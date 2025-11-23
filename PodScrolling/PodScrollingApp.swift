@@ -7,7 +7,6 @@
 
 import SwiftUI
 
-@main
 struct PodScrollingApp: App {
     var body: some Scene {
         WindowGroup {
